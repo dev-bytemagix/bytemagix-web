@@ -1,0 +1,35 @@
+:root {
+    /* Core Colors */
+    --bg-dark: #0a0a0a;
+    --bg-card: #141414;
+    --text-primary: #ffffff;
+    --text-secondary: #a1a1aa;
+
+    /* Brand Gradients */
+    --accent-primary: #6366f1;
+    /* Indigo */
+    --accent-secondary: #8b5cf6;
+    /* Violet */
+    --accent-glow: rgba(99, 102, 241, 0.5);
+
+    --gradient-main: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    --gradient-text: linear-gradient(to right, #ffffff, #c7d2fe);
+
+    /* Spacing */
+    --container-width: 1200px;
+    --header-height: 80px;
+    --section-spacing: 120px;
+
+    /* Typography */
+    --font-main: 'Outfit', sans-serif;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 
+html.light-mode {
+    Potential Light mode overrides if needed later 
+} 
+*/
